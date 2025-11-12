@@ -45,7 +45,7 @@
 		<!--<div style="">촬영: <strong><a class="actual_link" href="https://x.com/guni1636">그니</a>, <a class="actual_link" href="https://x.com/0blackmir0_">루리</a></strong></div>
 		<div style="height:16px;"></div>-->
 		<div>문의사항은 아래 이메일로 부탁드립니다.</div>
-		<img src="/images/email_addr_nocaption_NEW.png" style="width:100%; max-width:200px; margin-left: auto; margin-right: auto;"/>
+		<img src="<?php echo $webroot;?>/images/email_addr_nocaption_NEW.png" style="width:100%; max-width:200px; margin-left: auto; margin-right: auto;"/>
 	</div>
 	
 	<!-- Bottom  -->

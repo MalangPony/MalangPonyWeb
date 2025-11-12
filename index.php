@@ -26,7 +26,7 @@
 	src="https://www.youtube.com/embed/ZtCIdW_r-U8" title="YouTube video player" frameborder="0" 
 	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
 	referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-	<a href="https://malangpony.com/old/post25/gallery" class="snsbtn snsbtn_larg malang_old" style="margin-top:-8px;">
+	<a href="<?php echo $webdomain;?>/old/post25/gallery" class="snsbtn snsbtn_larg malang_old" style="margin-top:-8px;">
 		<img src="<?php echo $webroot;?>/sprites/photo_camera_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" style="filter:drop-shadow(0 0 2px #5f4385);"/>
 		1회 말랑포니 사진 갤러리
 	</a>
