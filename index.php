@@ -19,7 +19,7 @@
 		1회 말랑포니 사진 갤러리
 	</a>
 	
-	<a href="<?php echo $webdomain;?>/old/pre25" class="snsbtn snsbtn_larg malang">
+	<a href="https://2025.malangpony.com" class="snsbtn snsbtn_larg malang">
 		<img src="<?php echo $webroot;?>/sprites/hanmari_CM_rev1_100px.png"/>
 		1회 말랑포니 웹사이트
 	</a>
