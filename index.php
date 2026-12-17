@@ -26,7 +26,7 @@
 	src="https://www.youtube.com/embed/ZtCIdW_r-U8" title="YouTube video player" frameborder="0" 
 	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
 	referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-	<a href="<?php echo $webdomain;?>/old/post25/gallery" class="snsbtn snsbtn_larg malang_old" style="margin-top:-8px;">
+	<a href="https://post2025.malangpony.com/gallery" class="snsbtn snsbtn_larg malang_old" style="margin-top:-8px;">
 		<img src="<?php echo $webroot;?>/sprites/photo_camera_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" style="filter:drop-shadow(0 0 2px #5f4385);"/>
 		1회 말랑포니 사진 갤러리
 	</a>
@@ -83,11 +83,11 @@
 	<div class="normaltext" style="font-size:0.8em; text-align:center; margin-top:24px;">
 		이전 웹사이트:
 		&nbsp;&nbsp;&nbsp;
-		<a href="<?php echo $webdomain;?>/old/pre25" class="actual_link">1회 말랑포니 (행사전)</a>
+		<a href="https://2025.malangpony.com" class="actual_link">1회 말랑포니 (행사전)</a>
 		&nbsp;&nbsp;&nbsp;
-		<a href="<?php echo $webdomain;?>/old/post25" class="actual_link">1회 말랑포니 (행사후)</a>
+		<a href="https://post2025.malangpony.com" class="actual_link">1회 말랑포니 (행사후)</a>
 		&nbsp;&nbsp;&nbsp;
-		<a href="<?php echo $webdomain;?>/old/pre25L" class="actual_link">말랑리틀포니 (행사전)</a>
+		<a href="https://2025l.malangpony.com" class="actual_link">말랑리틀포니 (행사전)</a>
 	</div>
 	
 	<div style="height:8px;"></div>
